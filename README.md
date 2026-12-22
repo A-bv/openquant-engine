@@ -4,6 +4,8 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+> **Note:** since November 2026 this engine is also kept in [A-bv/openquant](https://github.com/A-bv/openquant) under `engine/`, where it receives its updates. This repository has not changed since July 2026.
+
 A corporate-finance engine you can actually trust: every formula is **pinned to
 the worked answer of a real finance exam**, and the whole theory was
 **backtested against ten years of real returns** — including the part where it
@@ -115,7 +117,7 @@ The public product built on these ideas — the interactive finance course as
 53 cards, decision journeys, and the "did the theory hold?" page — lives at
 [**A-bv/openquant**](https://github.com/A-bv/openquant) and runs entirely in
 the browser: [a-bv.github.io/openquant](https://a-bv.github.io/openquant/).
-This engine was extracted from it in July 2026 so that each repo tells one
-story.
+This engine was extracted from it in July 2026. In November 2026 the two were
+consolidated again: openquant now carries the engine in its `engine/` folder.
 
 MIT licensed. The finance follows Berk & DeMarzo, *Corporate Finance*.
